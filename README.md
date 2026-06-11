@@ -1,7 +1,3 @@
-For a **fresher**, it's better not to call yourself a "Frontend Developer | Full Stack Developer | Backend Developer" all at once, because recruiters may see that as overstating experience. Instead, position yourself as an **aspiring Full Stack Developer** with strong interest in web development.
-
-Here's a polished version:
-
 # Hi 👋, I'm Abhishek Kumar Sharma
 
 ### 💻 Computer Science Engineer | Aspiring Full Stack Developer | Problem Solver
