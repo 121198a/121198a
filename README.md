@@ -15,6 +15,7 @@
 ### Frontend
 
 * HTML5
+* Tailwind Css 4
 * CSS3
 * JavaScript (ES6+)
 * React.js
